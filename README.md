@@ -1,12 +1,20 @@
-# Tripleten web_project_around_pt
-Projeto de página web com perfil de usuário e galeria de cartões, desenvolvido durante o bootcamp de desenvolvimento web da TripleTen.
+# Around The U.S.
+
+Página web com perfil de usuário e galeria de cartões de fotos, desenvolvida durante o bootcamp de desenvolvimento web da TripleTen.
+
+🔗 **Demonstração ao vivo:** [Veja o projeto no GitHub Pages](https://silvia-guimaraes.github.io/web_project_around_pt/)
+
+![Captura de tela do projeto](./images/screenshot.png)
 
 ## Funcionalidades
 
-- Pop-up "Editar perfil" que abre ao clicar no botão de edição e fecha ao clicar no X
-- Campos do formulário preenchidos automaticamente com o nome e a descrição exibidos na página
-- Atualização do nome e da descrição do perfil ao salvar o formulário, com fechamento automático do pop-up
-- Funções reutilizáveis `openModal()` e `closeModal()` para abrir e fechar qualquer modal
+- Pop-up "Editar perfil": abre e fecha pelos botões, vem preenchido com os dados atuais e atualiza o nome e a descrição ao salvar
+- Seis cartões iniciais gerados com JavaScript a partir de um elemento `<template>` e de um array de dados
+- Pop-up "Novo local": cria um cartão com título e link de imagem, que aparece no início da galeria
+- Botão de curtir: o coração muda de aparência a cada clique
+- Botão de excluir: remove o cartão da página
+- Imagem ampliada: ao clicar na foto de um cartão, abre um pop-up com a imagem maior e a legenda
+- Valores padrão ("Lugar sem nome" e uma imagem genérica) para cartões com dados incompletos
 
 ## Tecnologias utilizadas
 
@@ -16,4 +24,4 @@ Projeto de página web com perfil de usuário e galeria de cartões, desenvolvid
 
 ## Observação
 
-As informações editadas no perfil não são salvas após recarregar a página. Isso será implementado nas próximas etapas, com a conexão a um servidor.
+As alterações feitas na página (perfil, cartões novos, curtidas e exclusões) não são salvas ao recarregar. Isso será implementado nas próximas etapas, com a conexão a um servidor.
